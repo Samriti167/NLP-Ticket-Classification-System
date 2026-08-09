@@ -48,7 +48,7 @@ The model classifies tickets into:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/NLP-Ticket-Classification-System.git
+git clone https://github.com/Samriti167/NLP-Ticket-Classification-System.git
 ```
 
 ### 2. Navigate to Project Directory   
