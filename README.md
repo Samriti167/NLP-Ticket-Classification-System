@@ -43,4 +43,13 @@ The model classifies tickets into:
 4. Evaluate model performance
 5. Use the trained model for real-time ticket classification
 
-## Project Structure
+## How to Run
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+
+python ticket_classifier.py
+
+streamlit run app.py```
