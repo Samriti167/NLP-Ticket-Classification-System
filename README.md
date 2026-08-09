@@ -54,7 +54,7 @@ git clone https://github.com/Samriti167/NLP-Ticket-Classification-System.git
 ### 2. Navigate to Project Directory   
 
 ```bash
-cd AI-Support-Ticket-Categorizer
+cd NLP-Ticket-Classification-System
 ```
 
 ### 3. Install Dependencies
