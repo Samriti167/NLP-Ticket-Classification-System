@@ -48,7 +48,7 @@ The model classifies tickets into:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Support-Ticket-Categorizer.git
+git clone https://github.com/your-username/NLP-Ticket-Classification-System.git
 ```
 
 ### 2. Navigate to Project Directory   
@@ -57,14 +57,14 @@ git clone https://github.com/your-username/AI-Support-Ticket-Categorizer.git
 cd AI-Support-Ticket-Categorizer
 ```
 
-```bash
 ### 3. Install Dependencies
 
+```bash
 pip install -r requirements.txt
 ```
 
 ### 4. Run Streamlit Application
 
 ```bash
-streamlit run app.py```
+streamlit run app.py
 ```
