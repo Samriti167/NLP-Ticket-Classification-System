@@ -45,11 +45,26 @@ The model classifies tickets into:
 
 ## How to Run
 
-### Install Dependencies
+### 1. Clone the Repository
 
 ```bash
+git clone https://github.com/your-username/AI-Support-Ticket-Categorizer.git
+```
+
+### 2. Navigate to Project Directory   
+
+```bash
+cd AI-Support-Ticket-Categorizer
+```
+
+```bash
+### 3. Install Dependencies
+
 pip install -r requirements.txt
+```
 
-python ticket_classifier.py
+### 4. Run Streamlit Application
 
+```bash
 streamlit run app.py```
+```
